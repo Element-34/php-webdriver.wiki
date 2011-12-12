@@ -8,8 +8,6 @@ $result = $session->element('id','signin')->text();
 ### Clicking an element (link, checkbox, etc.)
 $session->element('id','signin')->click(""); //POST w/ empty data to click command.  using just click() may work for you too.
 ### Typing into text field
-Maybe something like this?: $session->element('id','searchText')->value(array("blah")); //didn't work for me. Wrong syntax?
-
 Values must be sent as an array of key presses.
 
 I ended up using a function from another webdriver php project (https://github.com/chibimagic/WebDriver-PHP):
