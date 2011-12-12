@@ -1,4 +1,4 @@
-# session() params necessary for different browsers.
+# Launching Different Browsers
 
 ## [HTMLUnit](http://code.google.com/p/selenium/wiki/HtmlUnitDriver)
     $web_driver = new WebDriver();
