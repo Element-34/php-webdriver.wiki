@@ -13,7 +13,7 @@ Values must be sent as an array of key presses.
 You could use a function from another webdriver php project (https://github.com/chibimagic/WebDriver-PHP):
 
 `
-function send_keys($toSend){
+function split_keys($toSend){
         $payload = array("value" => preg_split("//u", $toSend, -1, PREG_SPLIT_NO_EMPTY));
         return $payload;
 }
@@ -22,13 +22,21 @@ function send_keys($toSend){
 This can be used:
 
 ``
-$session->element("id", "element id")->value(send_keys("I want to send this"));
+$session->element("id", "element id")->value(split_keys("I want to send this"));
 ``
 
 Or more simply, it may work to just do:
 
 ``
 $session->value(array('value' => str_split("I want to send this")));
+``
+
+Or you can try setting the text inputs value directly via javascript like this:
+
+``
+$session->execute(array(
+      'script' => 'arguments[0].value = arguments[1];',
+      'args' => array(array('ELEMENT' => $this->getID()), "I want to send this")));
 ``
 
 ### Get attribute of an element
