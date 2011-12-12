@@ -6,7 +6,7 @@ I find the project main page lacking in documenting the API / user interface of 
 ### Getting text of an element
 $result = $session->element('id','signin')->text();
 ### Clicking an element (link, checkbox, etc.)
-$session->element('id','signin')->click(""); //POST w/ empty data to click command, as session & element already passed w/ object. Using just click() won't work, I guess POST requires "" where GET can be null.
+$session->element('id','signin')->click(""); //POST w/ empty data to click command, as session & element already passed w/ object. Using just click() won't work, I guess POST requires "" where GET can be null.  (just click() works for me...)
 ### Typing into text field
 Maybe something like this?: $session->element('id','searchText')->value(array("blah")); //didn't work for me. Wrong syntax?
 
