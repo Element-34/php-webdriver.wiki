@@ -3,7 +3,7 @@
 Here is my attempt at helping others learn to use this binding. Others out there who are more experienced with this PHP binding, please add to this page as you get to it please.
 
 ## Working with elements
-**NOTE:** the examples here are done shorthand, in single line chained calls, though if we wanted to perform several actions on the same element, we could save the WebElement into a variable and then make subsequent calls from that element.
+**NOTE:** the examples here are done shorthand, in single line chained calls, though if we wanted to perform several actions on the same element, we could save the WebDriverElement into a variable and then make subsequent calls from that element.
 
 ### Getting text of an element
     $result = $session->element('id','signin')->text();
