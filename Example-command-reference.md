@@ -9,6 +9,25 @@ $result = $session->element('id','signin')->text();
 $session->element('id','signin')->click(""); //POST w/ empty data to click command, as session & element already passed w/ object. Using just click() won't work, I guess POST requires "" where GET can be null.
 ### Typing into text field
 Maybe something like this?: $session->element('id','searchText')->value(array("blah")); //didn't work for me. Wrong syntax?
+
+Values must be sent as an array of key presses.
+
+I ended up using a function from another webdriver php project (https://github.com/chibimagic/WebDriver-PHP):
+
+`
+function send_keys($toSend){
+        $payload = array("value" => preg_split("//u", $toSend, -1, PREG_SPLIT_NO_EMPTY));
+        return $payload;
+}
+`
+This can be used:
+
+``
+$session->element("id", "element id")->value(send_keys("I want to send this"));
+``
+
+There may be a better/different way of generating the array, but this 'just worked' and I've not had any problems, so far.
+
 ### Get attribute of an element
 $attr = $session->element('id','signin')->attribute('maxlength');
 ### More commands to come...
