@@ -26,6 +26,7 @@ $session->element("id", "element id")->value(send_keys("I want to send this"));
 ``
 
 Or more simply, it may work to just do:
+
 ``
 $session->value(array('value' => str_split("I want to send this")));
 ``
