@@ -42,6 +42,7 @@ Or you can try setting the text inputs value directly via javascript like this:
 
 ### Get value of an input element
 
-   $element->attribute("value"); //no direct method to call like $element->value();
+    // no direct method to call like $element->value(); since that is not in the protocol
+    $element->attribute("value");
 
 ### More commands to come...
