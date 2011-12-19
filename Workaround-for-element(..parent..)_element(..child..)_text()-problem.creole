@@ -2,7 +2,7 @@ https://github.com/facebook/php-webdriver/issues/15
 
 **Not-working code:**
 
-{{{ $total = $session->element('xpath', '//td[@class="parent"]') ->element('xpath', '//td[@class="child"]') ->text() }}}
+{{{ $total = $session->element('xpath', '//td[@class="parent"]')->element('xpath', '//td[@class="child"]')->text(); }}}
 
 **WA:**
 
