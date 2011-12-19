@@ -16,4 +16,7 @@ Where waitForAjax method is defined as
     }
 }}}  
 
-This code works only for scripts with jQuery framework
+This code works only for scripts with jQuery framework.
+
+Original article/Other solutions
+http://agilesoftwaretesting.com/?p=111
