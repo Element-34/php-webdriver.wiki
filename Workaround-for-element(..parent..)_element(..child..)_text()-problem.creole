@@ -7,3 +7,7 @@ https://github.com/facebook/php-webdriver/issues/15
 **WA:**
 
 {{{ $total = $session->element('xpath', "//td[@class='parent']/following-sibling::td[@class='child']")->text(); }}}
+
+or
+
+{{{$total = $session->element('xpath', "//td[@class='total' and text()='Subtotal:']/following-sibling::td[@class='total-value']")->text();}}}
