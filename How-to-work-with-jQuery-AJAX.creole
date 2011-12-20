@@ -1,19 +1,16 @@
 {{{
-..
 $session->element('xpath', "//button[@class='button main-button add-to-cart-button']")->click();
 $this->waitForAjax();
 $session->element('link text', 'View cart')->click();
-...
 }}}
 
 Where waitForAjax method is defined as
 {{{
-    protected function waitForAjax()
-    {
-        do {
-            sleep(2);
-        } while($this->session->execute(array('script' => 'return jQuery.active', 'args' => array())));
-    }
+protected function waitForAjax() {
+    do {
+        sleep(2);
+    } while($this->session->execute(array('script' => 'return jQuery.active', 'args' => array())));
+}
 }}}  
 
 This code works only for scripts with jQuery framework.
