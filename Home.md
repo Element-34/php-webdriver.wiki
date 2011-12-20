@@ -5,3 +5,5 @@ Feel free to add useful stuff here.
 [HowTo Launch Each Browser](https://github.com/facebook/php-webdriver/wiki/Launching-Browsers)
 
 [HowTo Work with jQuery/Ajax](https://github.com/facebook/php-webdriver/wiki/How-to-work-with-jQuery-AJAX)
+
+[HowTo Work with Element Hierarchy](https://github.com/facebook/php-webdriver/wiki/Working-with-element-hierarchy) 
