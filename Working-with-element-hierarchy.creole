@@ -1,4 +1,4 @@
-**The same level**
+**Sibling relationship**
 {{{
 <div id='base_element'></div>
 <div class="descr">test is passed</div>
