@@ -72,6 +72,17 @@ your script and throws a timeout exception.
 
 Similar to synchronous script, the async script is wrapped in an anonymous function.
 
+#### Simple example
+
+    $sResult = $session->execute_async(array(
+      'script' => 'arguments[arguments.length-1]("done");',
+      'args' => array(),
+    ));
+
+`$sResult` == "done"
+
+#### More complex example
+
 In the example below, we poll the global `window.MY_STUFF_DONE` value at regular intervals,
 waiting for it to exist with a non-false value.  Once we see it, we return back to the
 calling php-webdriver code with the value `"done"`.
