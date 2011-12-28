@@ -123,3 +123,13 @@ calling php-webdriver code with the value `"done"`.
     ));
 
 `$sResult` == "done"
+
+## Window handling
+
+### Getting current window handle
+
+    $handle = $session->window_handle();
+
+### Getting all window handles as array
+
+    $handles = $session->window_handles(); //now can iterate through array to get desired handle
