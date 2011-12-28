@@ -45,7 +45,18 @@ Or you can try setting the text inputs value directly via javascript like this:
     // no direct method to call like $element->value(); since that is not in the protocol
     $element->attribute("value");
 
-### More commands to come...
+### Drag And Drop
+
+    //this requires a sequence of steps as follows:
+    //1st find the source and target/destination elements to use as reference to do the drag and drop
+    $from = $session->element('xpath',"//div[@class='here']");
+    $to = $session->element('id','there');
+    //now perform drag and drop
+    $session->moveto(array('element' => $from->getID())); //move to source location, using reference to source element
+    $session->buttondown(""); //click mouse to start drag, defaults to left mouse button
+    $session->moveto(array('element' => $to->getID())); //move to target location, using reference to target element
+    $session->buttonup(""); //release mouse to complete drag and drop operation
+    //it may be worthwhile to encapsulate these steps into a function called draganddrop($src,$target), etc.
 
 ## Executing JavaScript
 
