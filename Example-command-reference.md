@@ -45,7 +45,7 @@ Or you can try setting the text inputs value directly via javascript like this:
     // no direct method to call like $element->value(); since that is not in the protocol
     $element->attribute("value");
 
-### Drag And Drop
+### Drag And Drop - from one element to another
 
     //this requires a sequence of steps as follows:
     //1st find the source and target/destination elements to use as reference to do the drag and drop
