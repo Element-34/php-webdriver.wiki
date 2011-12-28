@@ -136,8 +136,8 @@ calling php-webdriver code with the value `"done"`.
 
 ### Switching to window
 
-See project home page or read me for examples
+See project home page or the readme file for examples
 
 ### Closing a window
 
-See project home page or read me for examples
+See project home page or the readme file for examples
