@@ -1,4 +1,4 @@
-# Overview #
+# Working with mobile devices #
 
 This page is work in progress. This page should describe some steps on how to set up environment to run tests on mobile devices using the PHP driver, extending upon the original Selenium project mobile device driver wiki pages. Please contribute to this if you are using this PHP driver to test on iPhone, iPad, or Android.
 
