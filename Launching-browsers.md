@@ -11,6 +11,7 @@
 
 ### Adding a Firefox Profile
     //see notes below for full details
+    $web_driver = new WebDriver();
     $session = $web_driver->session('firefox', array('firefox_profile' => file_get_contents("pathTo\Base64EncodedZipFileOfFirefoxProfile.txt")));
     //can also pass additional desired capabilities above
 
