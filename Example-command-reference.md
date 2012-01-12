@@ -15,7 +15,7 @@ Here is my attempt at helping others learn to use this binding. Others out there
 ### Typing into text field
 Values must be sent as an array of key presses.
 
-You could use a function from another webdriver php project (https://github.com/chibimagic/WebDriver-PHP):
+You could use a function from another webdriver php project (<https://github.com/chibimagic/WebDriver-PHP>):
 
     function split_keys($toSend){
         $payload = array("value" => preg_split("//u", $toSend, -1, PREG_SPLIT_NO_EMPTY));
