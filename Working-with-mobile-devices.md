@@ -15,5 +15,14 @@ http://code.google.com/p/selenium/wiki/AndroidDriver
 TBD
 
 ## Android ##
+    //start up Android WebDriver server per wiki 1st
+    require './facebook-php-webdriver/__init__.php'; //or however your import of the files goes...
+    $driver = new WebDriver('http://localhost:8080/wd/hub'); //connect to Android WebDriver server on port 8080
+    $session = $d->session('android'); //can also pass desired capabilities JSON for more explicit selection, but this is the bare minimum.
+    $s->open('http://www.yourdomain.com');
+    $s->element('id','searchText')->clear("");
+    $s->element('id','searchText')->value(array('value' => str_split("testing 123")));
 
-TBD
+The following is the desired capabilities object output by Java code for AndroidDriver during execution (against emulator running Android 2.2), useful for reference in constructing your own capabilities object:
+
+    {"desiredCapabilities":"Capabilities [{platform=ANDROID, browserName=android, browserConnectionEnabled=true, rotatable=true,takesScreenshot=true, version=}]"}
