@@ -36,6 +36,10 @@ Or you can try setting the text inputs value directly via javascript like this:
     $args = array(array('ELEMENT' => $this->getID()), "I want to send this")));
     $session->execute(array('script' => $script, 'args' => $args));
 
+### Sending native keypress OR pressing non-text key
+
+TBD - how to do this? Can refer to [JSONWireProtocol](http://code.google.com/p/selenium/wiki/JsonWireProtocol#/session/:sessionId/element/:id/value), but how to send the keycode?
+
 ### Get attribute of an element
 
     $attr = $session->element('id','signin')->attribute('maxlength');
