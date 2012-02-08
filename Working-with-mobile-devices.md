@@ -15,7 +15,7 @@ http://code.google.com/p/selenium/wiki/AndroidDriver
 TBD
 
 ## Android ##
-    //start up Android WebDriver server per wiki 1st
+    //start up Android WebDriver server per wiki 1st then...
     require './facebook-php-webdriver/__init__.php'; //or however your import of the files goes...
     $driver = new WebDriver('http://localhost:8080/wd/hub'); //connect to Android WebDriver server on port 8080
     $session = $d->session('android'); //can also pass desired capabilities JSON for more explicit selection, but this is the bare minimum.
