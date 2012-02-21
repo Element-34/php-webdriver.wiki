@@ -145,3 +145,20 @@ See project home page or the readme file for examples
 ### Closing a window
 
 See project home page or the readme file for examples
+
+## Switching frames
+
+	// Open URL
+	$this->_session->open('http://www.facebook.com/cocacola');
+
+	// Grab hold of the ID of your iframe
+	$id = $this->_session->element('xpath', "//div[@id='pagelet_app_runner']//iframe")->attribute('id');
+
+	// Switch frames using that ID
+	$this->_session->frame(array('id'=>$id));
+
+	// Output the HTML so we can see the right frame was selected
+	echo $this->_session->source();
+
+	// Do element queries as normal
+	var_dump($this->_session->element('id', "bottom]")->displayed());
