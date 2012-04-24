@@ -36,6 +36,13 @@ Or you can try setting the text inputs value directly via javascript like this:
     $args = array(array('ELEMENT' => $this->getID()), "I want to send this")));
     $session->execute(array('script' => $script, 'args' => $args));
 
+
+### How to clear the existing value in text field
+
+If a text field already has a non-empty value and you want to update that field, here's how to clear the existing value:
+
+    $session->element("id", "element id")->clear();
+
 ### Sending native keypress OR pressing non-text key
 
 TBD - how to do this? Can refer to [JSONWireProtocol](http://code.google.com/p/selenium/wiki/JsonWireProtocol#/session/:sessionId/element/:id/value), but how to send the keycode?
