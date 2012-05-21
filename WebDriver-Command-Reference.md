@@ -67,4 +67,15 @@ Get logs
 
 Example:
 
-Returns:
+$logs = $session->log();
+
+Returns: array
+
+array(
+    array(
+        'level' => ...,
+        'timestamp' => ...,
+        'message' => ...,
+    ),
+    ...
+)
