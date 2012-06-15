@@ -12,7 +12,13 @@ http://code.google.com/p/selenium/wiki/AndroidDriver
 
 ## iPhone and iPad ##
 
-TBD
+    //start up iWebDriver server per wiki 1st then...
+    require './facebook-php-webdriver/__init__.php'; //or however your import of the files goes...
+    $driver = new WebDriver('http://localhost:3001/wd/hub'); //connect to Android WebDriver server on port 8080
+    $session = $d->session('iphone'); //can also pass desired capabilities JSON for more explicit selection, but this is the bare minimum.
+    $s->open('http://www.yourdomain.com');
+    $s->element('id','searchText')->clear("");
+    $s->element('id','searchText')->value(array('value' => str_split("testing 123")));
 
 ## Android ##
     //start up Android WebDriver server per wiki 1st then...
