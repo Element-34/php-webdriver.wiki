@@ -56,6 +56,11 @@ TBD - how to do this? Can refer to [JSONWireProtocol](http://code.google.com/p/s
     // no direct method to call like $element->value(); since that is not in the protocol
     $element->attribute("value");
 
+### Take a screenshot
+
+    $imgData = base64_decode($session->screenshot());
+    file_put_contents('screenshot.png', $imgData);
+
 ### Drag And Drop
 
 #### Drag and Drop from one element to another
