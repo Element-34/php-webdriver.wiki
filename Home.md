@@ -1,1 +1,1 @@
-[Release Notes](https://github.com/facebook/php-webdriver/wiki/ReleaseNotes)
+[Release Notes](https://github.com/Element-34/php-webdriver/wiki/ReleaseNotes)
