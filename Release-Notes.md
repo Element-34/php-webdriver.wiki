@@ -1,3 +1,19 @@
+## 1.6.0
+
+New
+* WebDriverSelect
+* ActionChains click
+
+Fixes
+* PHP 5.4 is crankier about some stuff so make the checking of whether something went wrong in an action chain a bit more clever
+
+## 1.5.0
+
+New
+* Can now proxy SSL traffic
+
+... time passes ...
+
 ## 1.0.1
 
 New
