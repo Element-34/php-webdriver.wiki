@@ -1,6 +1,6 @@
 ## 1.7.0
 
-* remainder of ActionChains implemented
+* remainder of ActionChains implemented; see https://github.com/Element-34/php-webdriver/blob/master/test/ActionChainsTest.php for examples
 * $session->switch_to_frame() will go to parent frame
 
 ## 1.6.0
