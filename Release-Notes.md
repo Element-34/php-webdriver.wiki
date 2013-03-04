@@ -1,3 +1,8 @@
+## 1.7.0
+
+* remainder of ActionChains implemented
+* $session->switch_to_frame() will go to parent frame
+
 ## 1.6.0
 
 New
