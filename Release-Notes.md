@@ -1,3 +1,15 @@
+## 1.10.0
+
+* Firefox profiles
+
+## 1.9.0
+
+* c'mon... forgot this for two releases?
+
+## 1.8.0
+
+* whoops
+
 ## 1.7.0
 
 * remainder of ActionChains implemented; see https://github.com/Element-34/php-webdriver/blob/master/test/ActionChainsTest.php for examples
