@@ -1,3 +1,8 @@
+## 1.11.0
+
+* fixed windows file uploads
+* fixed $this->session->switch_to_alert()
+
 ## 1.10.0
 
 * Firefox profiles
